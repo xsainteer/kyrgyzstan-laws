@@ -8,5 +8,6 @@
 
 - [Статья 1](statya-001.md)
 - [Статья 2](statya-002.md)
+- [Статья 3](statya-003.md)
 
 Источник: [cbd.minjust.gov.kg/4-357](https://cbd.minjust.gov.kg/4-357/ru)
