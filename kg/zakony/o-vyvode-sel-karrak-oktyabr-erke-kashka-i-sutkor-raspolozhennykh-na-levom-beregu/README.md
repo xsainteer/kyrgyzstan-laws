@@ -13,5 +13,6 @@
 - [Статья 3](statya-003.md)
 - [Статья 4](statya-004.md)
 - [Статья 5](statya-005.md)
+- [Статья 6](statya-006.md)
 
 Источник: [cbd.minjust.gov.kg/4-243](https://cbd.minjust.gov.kg/4-243/ru)
