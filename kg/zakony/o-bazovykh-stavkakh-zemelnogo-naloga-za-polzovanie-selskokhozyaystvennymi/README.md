@@ -44,5 +44,6 @@
 - [Статья 10](statya-010.md)
 - [Статья 11](statya-011.md)
 - [Статья 12](statya-012.md)
+- [Статья 13](statya-013.md)
 
 Источник: [cbd.minjust.gov.kg/4-1583](https://cbd.minjust.gov.kg/4-1583/ru)
