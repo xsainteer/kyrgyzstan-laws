@@ -23,9 +23,18 @@
 - [Статья 17](statya-017.md)
 - [Статья 18](statya-018.md)
 - [Статья 19](statya-019.md)
+- [Статья 20](statya-020.md)
 
 Принят Жогорку Кенешем
 
 Кыргызской Республики 19 декабря 2008 года
+
+## Приложения
+
+- [Приложение 1](prilozhenie-1.md)
+- [Приложение 2](prilozhenie-2.md)
+- [Приложение 5](prilozhenie-3.md)
+- [Приложение 6](prilozhenie-4.md)
+- [Приложение № 7](prilozhenie-5.md)
 
 Источник: [cbd.minjust.gov.kg/4-3941](https://cbd.minjust.gov.kg/4-3941/ru)
